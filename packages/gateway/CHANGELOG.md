@@ -1,5 +1,11 @@
 # @ai-sdk/gateway
 
+## 3.0.131
+
+### Patch Changes
+
+- 6160ced: fix(gateway): surface provider warnings in embedding and reranking responses
+
 ## 3.0.130
 
 ### Patch Changes
